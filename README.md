@@ -1,5 +1,5 @@
-## 沐阳先生的博客
+# 旧博客（已停用）
 
-使用 Github Action 在线构建的 Hexo 博客站点，网址为 [https://www.muyangplus.top](https://www.muyangplus.top)。
+这里原来放的是旧博客生成的网页，现在不再发布。新的博客在 www.muyangplus.top。
 
-关于[我](https://www.muyangplus.top/about)。
+旧网页完整保留在 old-site 分支。
